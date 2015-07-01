@@ -1,5 +1,3 @@
-### explicitly exluded iText library because of the associated AGPL License ###
-
 included:
 - PDFBOX    - https://pdfbox.apache.org/
 - Tess4J    - http://tess4j.sourceforge.net/
@@ -9,3 +7,5 @@ included:
 licenses:
 - http://www.apache.org/licenses/LICENSE-2.0.html
 - http://www.gnu.org/licenses/lgpl.html
+
+### explicitly exluded iText library because of the associated AGPL License ###
