@@ -1,0 +1,1 @@
+explicitly exluded iText library because of the associated AGPL License
